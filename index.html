@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naag, Erwin Jim M. | Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Erwin Jim M. Naag, an aspiring Full-Stack Developer. Projects, skills, experience and contact.">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <!-- Lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===================== HEADER / NAVIGATION ===================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#top" class="nav__logo">EJMN<span>.</span></a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" aria-label="Switch color theme">
+            <svg class="theme-toggle__icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero container" id="top" aria-labelledby="hero-title">
+      <p class="hero__eyebrow">Hello, I'm</p>
+      <!-- EDIT: your full name -->
+      <h1 class="hero__title" id="hero-title">Erwin Jim M. Naag</h1>
+      <!-- EDIT: the IT role you are aiming for -->
+      <p class="hero__role">Aspiring Full-Stack Developer</p>
+      <p class="hero__bio">
+        I'm Studying Bachelor of Science in Information Technology, I like to solve different kinds of problem that is feasible for everyone and can make people's live easygoing,
+        and I'm looking for an Internship or a permanent job as a Developer.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="https://github.com/EJMN4821" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/ejhay-naag-b05812290/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <!-- Put your resume PDF in the assets folder with this exact name -->
+        <a class="btn btn--ghost" href="assets/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 class="section__title" id="projects-title">Projects</h2>
+        <p class="section__intro">A few things I've built. Each one lists the problem, the tools, and what I did.</p>
+
+        <div class="projects">
+          <!-- ---------- PROJECT 1 ---------- -->
+          <article class="project">
+            <div class="project__header">
+              <h3 class="project__title">WardrobeX</h3>
+              <span class="project__badge">ITEC 75 · Featured</span>
+            </div>
+            <p class="project__summary">Point-of-Sale and Inventory Management System for a retail clothing store.</p>
+
+            <dl class="project__details">
+              <dt>Problem</dt>
+              <!-- EDIT: rewrite in your own words (what was the store doing before, and what went wrong?) -->
+              <dd>A small clothing store tracking sales and stock by hand loses track of what's selling, runs out of items without warning, and has no quick view of daily income. WardrobeX puts checkout, stock and reports in one system.</dd>
+
+              <dt>My role</dt>
+              <!-- EDIT: say exactly what YOU built. Be honest, because your grade depends on it. -->
+              <dd>Describe exactly which parts you built (e.g. database design, FastAPI endpoints, JWT login, the POS screen, reports).</dd>
+
+              <dt>Architecture</dt>
+              <dd>React + Vite single-page app talks to a FastAPI REST API through an Axios client that attaches a JWT to every request. The API is layered: <strong>routers</strong> (HTTP endpoints) → <strong>CRUD</strong> modules (business logic) → <strong>SQLAlchemy models</strong> → MySQL (7 tables). Role-based access (admin, manager, cashier, inventory staff) is enforced on both sides: a backend dependency rejects unauthorized roles, and protected routes in React hide pages a user can't access.</dd>
+
+              <dt>Key features</dt>
+              <dd>
+                <ul class="feature-list">
+                  <li>POS checkout with cart, 12% tax, cash / GCash / card, change computation and automatic stock deduction</li>
+                  <li>Inventory with stock-in log and automatic low-stock alerts</li>
+                  <li>Daily / weekly / monthly sales reports and best-seller charts (Recharts)</li>
+                  <li>Dashboard with today's sales, transaction count and active alerts</li>
+                </ul>
+              </dd>
+            </dl>
+
+            <ul class="tags" aria-label="Tech stack">
+              <li>React</li>
+              <li>Vite</li>
+              <li>Tailwind CSS</li>
+              <li>FastAPI</li>
+              <li>SQLAlchemy</li>
+              <li>MySQL</li>
+              <li>JWT</li>
+            </ul>
+
+            <div class="project__links">
+              <!-- WardrobeX needs a running backend + MySQL, so there's no free static demo.
+                   Linking to your demo video (or screenshots) is an honest substitute. -->
+              <a href="#" target="_blank" rel="noopener noreferrer">Demo video →</a> <!-- EDIT -->
+              <a href="https://github.com/EJMN4821/WardrobeX" target="_blank" rel="noopener noreferrer">Source code →</a>
+            </div>
+          </article>
+
+          <!-- ---------- PROJECT 2 ---------- -->
+          <article class="project">
+            <div class="project__header">
+              <h3 class="project__title">Project Two</h3>
+              <span class="project__badge">Type of project</span>
+            </div>
+            <dl class="project__details">
+              <dt>Problem</dt>
+              <dd>What problem does it solve, and for whom?</dd>
+              <dt>My role</dt>
+              <dd>What did you personally build?</dd>
+              <dt>Architecture</dt>
+              <dd>How is it structured? (frontend, backend, database, APIs)</dd>
+            </dl>
+            <ul class="tags" aria-label="Tech stack">
+              <li>Tech 1</li>
+              <li>Tech 2</li>
+              <li>Tech 3</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" target="_blank" rel="noopener noreferrer">Live demo →</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">Source code →</a>
+            </div>
+          </article>
+
+          <!-- ---------- PROJECT 3 ---------- -->
+          <article class="project">
+            <div class="project__header">
+              <h3 class="project__title">Project Three</h3>
+              <span class="project__badge">Type of project</span>
+            </div>
+            <dl class="project__details">
+              <dt>Problem</dt>
+              <dd>What problem does it solve, and for whom?</dd>
+              <dt>My role</dt>
+              <dd>What did you personally build?</dd>
+              <dt>Architecture</dt>
+              <dd>How is it structured? (frontend, backend, database, APIs)</dd>
+            </dl>
+            <ul class="tags" aria-label="Tech stack">
+              <li>Tech 1</li>
+              <li>Tech 2</li>
+              <li>Tech 3</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" target="_blank" rel="noopener noreferrer">Live demo →</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">Source code →</a>
+            </div>
+          </article>
+
+          <!-- To add Project 4 or 5: copy one whole <article class="project"> ... </article> block -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section section--alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 class="section__title" id="skills-title">Technical Skills</h2>
+
+        <!-- EDIT: keep only tools you can actually talk about -->
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Frameworks &amp; Libraries</h3>
+            <ul class="tags">
+              <li>React</li>
+              <li>FastAPI</li>
+              <li>Tailwind CSS</li>
+              <li>SQLAlchemy</li>
+              <li>Pydantic</li>
+              <li>Recharts</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Databases</h3>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>MySQL Workbench</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools &amp; DevOps</h3>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Vite</li>
+              <li>npm</li>
+              <li>REST APIs</li>
+              <li>JWT Auth</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE & CREDENTIALS ===================== -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <h2 class="section__title" id="experience-title">Experience &amp; Credentials</h2>
+
+        <div class="credentials">
+          <div class="credential-group">
+            <h3>Education &amp; Coursework</h3>
+            <ul class="timeline">
+              <li>
+                <!-- EDIT -->
+                <p class="timeline__meta">20XX – Present</p>
+                <p class="timeline__title">BS Information Technology, Cavite State University Bacoor Campus</p>
+                <p class="timeline__text">Relevant coursework: ITEC 75 System Integration and Architecture I, Web Development, Database Systems.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="credential-group">
+            <h3>Internships &amp; Hackathons</h3>
+            <ul class="timeline">
+              <li>
+                <!-- EDIT: or delete this group if you have none yet -->
+                <p class="timeline__meta">Month 20XX</p>
+                <p class="timeline__title">Role / Event name, Organization</p>
+                <p class="timeline__text">One line on what you did or achieved.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="credential-group">
+            <h3>Certifications</h3>
+            <ul class="timeline">
+              <li>
+                <p class="timeline__meta">2026</p>
+                <p class="timeline__title">Secure by Intelligence: AI in Cybersecurity, Ethel Programming Computer Programming Services</p>
+                <a href="assets/cert-ai-cybersecurity.png" target="_blank" rel="noopener">
+                  <img class="cert-img"
+                       src="assets/cert-ai-cybersecurity.png"
+                       alt="Secure by Intelligence: AI in Cybersecurity certificate">
+                </a>
+              </li>
+              <li>
+                <p class="timeline__meta">2026</p>
+                <p class="timeline__title">Connected but Protected: Cybersecurity and Digital Security in the Internet of Things, Ethel Programming Computer Programming Services</p>
+                <a href="assets/cert-iot-security.png" target="_blank" rel="noopener">
+                  <img class="cert-img"
+                       src="assets/cert-iot-security.png"
+                       alt="Connected but Protected: IoT Security certificate">
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="contact__info">
+          <h2 class="section__title" id="contact-title">Contact</h2>
+          <p>Open to internships, junior roles and collaborations. Send me a message or email me directly.</p>
+          <!-- EDIT: your email (both the href and the text) -->
+          <p><a class="contact__email" href="mailto:eeghieboy@gmail.com">eeghieboy@gmail.com</a></p>
+        </div>
+
+        <!--
+          The form sends through Formspree (free, no API key needed in your code).
+          1. Sign up at formspree.io, create a form, copy its ID.
+          2. Replace YOUR_FORM_ID below.
+          Until you do, the form falls back to opening the visitor's email app.
+        -->
+        <form class="contact__form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn btn--primary" type="submit">Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <!-- EDIT: your name -->
+      <p>© <span id="year"></span> Erwin Jim M. Naag. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
