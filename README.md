@@ -2,7 +2,7 @@
 
 My personal portfolio website. It showcases my projects, technical skills, experience and contact details.
 
-**Live site:** https://YOUR-USERNAME.github.io/portfolio/ <!-- EDIT after deploying -->
+**Live site:** https://ejmn4821.github.io/portfolio/
 
 ## Sections
 
@@ -49,7 +49,7 @@ portfolio/
 ## Run locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/portfolio.git
+git clone https://github.com/EJMN4821/portfolio.git
 cd portfolio
 ```
 
