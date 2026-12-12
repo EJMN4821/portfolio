@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Naag, Erwin Jim M. | Full-Stack Developer</title>
   <meta name="description" content="Portfolio of Erwin Jim M. Naag, an aspiring Full-Stack Developer. Projects, skills, experience and contact.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add("js");</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -41,6 +44,10 @@
   <main id="main">
     <!-- ===================== HERO ===================== -->
     <section class="hero container" id="top" aria-labelledby="hero-title">
+            <img class="hero__photo"
+           src="assets/NAAG_ERWIN_JIM_M.jpg"
+           alt="Photo of Erwin Jim M. Naag"
+           width="160" height="160">
       <p class="hero__eyebrow">Hello, I'm</p>
       <!-- EDIT: your full name -->
       <h1 class="hero__title" id="hero-title">Erwin Jim M. Naag</h1>
@@ -54,7 +61,7 @@
       <div class="hero__actions">
         <a class="btn btn--primary" href="https://github.com/EJMN4821" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a class="btn btn--ghost" href="https://www.linkedin.com/in/ejhay-naag-b05812290/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <!-- Put your resume PDF in the assets folder with this exact name -->
+        
         <a class="btn btn--ghost" href="assets/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
       </div>
     </section>
@@ -63,10 +70,10 @@
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="container">
         <h2 class="section__title" id="projects-title">Projects</h2>
-        <p class="section__intro">A few things I've built. Each one lists the problem, the tools, and what I did.</p>
+        <p class="section__intro">A few things I've built. Lists the problem, the tools, and what I did.</p>
 
         <div class="projects">
-          <!-- ---------- PROJECT 1 ---------- -->
+          <!-- ---------- PROJECT ---------- -->
           <article class="project">
             <div class="project__header">
               <h3 class="project__title">WardrobeX</h3>
@@ -76,12 +83,12 @@
 
             <dl class="project__details">
               <dt>Problem</dt>
-              <!-- EDIT: rewrite in your own words (what was the store doing before, and what went wrong?) -->
+              
               <dd>A small clothing store tracking sales and stock by hand loses track of what's selling, runs out of items without warning, and has no quick view of daily income. WardrobeX puts checkout, stock and reports in one system.</dd>
 
               <dt>My role</dt>
               <!-- EDIT: say exactly what YOU built. Be honest, because your grade depends on it. -->
-              <dd>Describe exactly which parts you built (e.g. database design, FastAPI endpoints, JWT login, the POS screen, reports).</dd>
+              <dd>Database design, FastAPI endpoints, JWT login, the POS screen, reports.</dd>
 
               <dt>Architecture</dt>
               <dd>React + Vite single-page app talks to a FastAPI REST API through an Axios client that attaches a JWT to every request. The API is layered: <strong>routers</strong> (HTTP endpoints) → <strong>CRUD</strong> modules (business logic) → <strong>SQLAlchemy models</strong> → MySQL (7 tables). Role-based access (admin, manager, cashier, inventory staff) is enforced on both sides: a backend dependency rejects unauthorized roles, and protected routes in React hide pages a user can't access.</dd>
@@ -106,7 +113,13 @@
               <li>MySQL</li>
               <li>JWT</li>
             </ul>
-
+             <div class="video-wrap">
+              <iframe src="https://drive.google.com/drive/folders/1ODheiOTd7e8zEVyaHusjmO7Q54N2i7ju?usp=sharing"
+                      title="WardrobeX demo video"
+                      loading="lazy"
+                      allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
+                      allowfullscreen></iframe>
+            </div>
             <div class="project__links">
               <!-- WardrobeX needs a running backend + MySQL, so there's no free static demo.
                    Linking to your demo video (or screenshots) is an honest substitute. -->
@@ -115,57 +128,6 @@
             </div>
           </article>
 
-          <!-- ---------- PROJECT 2 ---------- -->
-          <article class="project">
-            <div class="project__header">
-              <h3 class="project__title">Project Two</h3>
-              <span class="project__badge">Type of project</span>
-            </div>
-            <dl class="project__details">
-              <dt>Problem</dt>
-              <dd>What problem does it solve, and for whom?</dd>
-              <dt>My role</dt>
-              <dd>What did you personally build?</dd>
-              <dt>Architecture</dt>
-              <dd>How is it structured? (frontend, backend, database, APIs)</dd>
-            </dl>
-            <ul class="tags" aria-label="Tech stack">
-              <li>Tech 1</li>
-              <li>Tech 2</li>
-              <li>Tech 3</li>
-            </ul>
-            <div class="project__links">
-              <a href="#" target="_blank" rel="noopener noreferrer">Live demo →</a>
-              <a href="#" target="_blank" rel="noopener noreferrer">Source code →</a>
-            </div>
-          </article>
-
-          <!-- ---------- PROJECT 3 ---------- -->
-          <article class="project">
-            <div class="project__header">
-              <h3 class="project__title">Project Three</h3>
-              <span class="project__badge">Type of project</span>
-            </div>
-            <dl class="project__details">
-              <dt>Problem</dt>
-              <dd>What problem does it solve, and for whom?</dd>
-              <dt>My role</dt>
-              <dd>What did you personally build?</dd>
-              <dt>Architecture</dt>
-              <dd>How is it structured? (frontend, backend, database, APIs)</dd>
-            </dl>
-            <ul class="tags" aria-label="Tech stack">
-              <li>Tech 1</li>
-              <li>Tech 2</li>
-              <li>Tech 3</li>
-            </ul>
-            <div class="project__links">
-              <a href="#" target="_blank" rel="noopener noreferrer">Live demo →</a>
-              <a href="#" target="_blank" rel="noopener noreferrer">Source code →</a>
-            </div>
-          </article>
-
-          <!-- To add Project 4 or 5: copy one whole <article class="project"> ... </article> block -->
         </div>
       </div>
     </section>
@@ -231,25 +193,14 @@
             <ul class="timeline">
               <li>
                 <!-- EDIT -->
-                <p class="timeline__meta">20XX – Present</p>
+                <p class="timeline__meta">2024 – Present</p>
                 <p class="timeline__title">BS Information Technology, Cavite State University Bacoor Campus</p>
                 <p class="timeline__text">Relevant coursework: ITEC 75 System Integration and Architecture I, Web Development, Database Systems.</p>
               </li>
             </ul>
           </div>
 
-          <div class="credential-group">
-            <h3>Internships &amp; Hackathons</h3>
-            <ul class="timeline">
-              <li>
-                <!-- EDIT: or delete this group if you have none yet -->
-                <p class="timeline__meta">Month 20XX</p>
-                <p class="timeline__title">Role / Event name, Organization</p>
-                <p class="timeline__text">One line on what you did or achieved.</p>
-              </li>
-            </ul>
-          </div>
-
+        
           <div class="credential-group">
             <h3>Certifications</h3>
             <ul class="timeline">
@@ -283,7 +234,6 @@
         <div class="contact__info">
           <h2 class="section__title" id="contact-title">Contact</h2>
           <p>Open to internships, junior roles and collaborations. Send me a message or email me directly.</p>
-          <!-- EDIT: your email (both the href and the text) -->
           <p><a class="contact__email" href="mailto:eeghieboy@gmail.com">eeghieboy@gmail.com</a></p>
         </div>
 
@@ -316,7 +266,7 @@
   <footer class="site-footer">
     <div class="container">
       <!-- EDIT: your name -->
-      <p>© <span id="year"></span> Erwin Jim M. Naag. Built with HTML, CSS and JavaScript.</p>
+      <p>© <span id="year"></span> EJMN. Built with HTML, CSS and JavaScript.</p>
     </div>
   </footer>
 

@@ -247,6 +247,37 @@ img { max-width: 100%; display: block; }
   gap: .75rem;
 }
 
+.hero__photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;          /* crops the photo to fill the circle without stretching */
+  object-position: center top; /* keeps your face in view; change to "center" if it's cut off */
+  border-radius: 50%;         /* this makes it a circle */
+  border: 4px solid var(--accent);
+  box-shadow: var(--shadow);
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 720px) {
+  .hero__photo { width: 130px; height: 130px; }
+}
+
+.video-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin-top: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 /* ---------- 6. Sections ---------- */
 .section { padding: clamp(3.5rem, 9vw, 6rem) 0; }
 .section--alt { background: var(--bg-alt); }
@@ -475,3 +506,99 @@ img { max-width: 100%; display: block; }
 
   .hero__actions .btn { flex: 1 1 auto; }
 }
+
+/* =========================================================
+   Fighting-game theme (overrides the colors and fonts above)
+   ========================================================= */
+:root,
+[data-theme="light"],
+[data-theme="dark"] {
+  --bg: #08080a;
+  --bg-alt: rgba(255, 255, 255, .03);
+  --surface: #111116;
+  --text: #f4f4f6;
+  --text-muted: #b9b9c3;
+  --border: #2b2b35;
+  --accent: #ff3b30;
+  --accent-hover: #ff6a5f;
+  --accent-soft: rgba(255, 59, 48, .14);
+  --on-accent: #08080a;
+  --radius: 2px;
+  --shadow: none;
+  --font: "Rajdhani", system-ui, sans-serif;
+  --display: "Oswald", "Impact", sans-serif;
+}
+
+body {
+  font-size: 1.15rem;
+  background:
+    radial-gradient(900px 520px at 85% -8%, rgba(255, 40, 30, .28), transparent 60%),
+    radial-gradient(700px 520px at -10% 45%, rgba(130, 70, 255, .18), transparent 60%),
+    repeating-linear-gradient(115deg, transparent 0 46px, rgba(255, 255, 255, .02) 46px 47px),
+    #08080a;
+  background-attachment: fixed;
+}
+
+/* Headings: tall, bold, uppercase, slanted */
+h1, h2, h3,
+.nav__logo,
+.hero__title,
+.section__title {
+  font-family: var(--display);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.hero__title {
+  font-style: italic;
+  font-weight: 700;
+  text-shadow: 0 0 28px rgba(255, 59, 48, .45);
+}
+.hero__role { font-family: var(--display); text-transform: uppercase; letter-spacing: .12em; color: var(--accent); }
+.hero__eyebrow { letter-spacing: .2em; text-transform: uppercase; }
+
+/* Red slash under each section title */
+.section__title { font-style: italic; position: relative; padding-bottom: .5rem; }
+.section__title::after {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 5px;
+  margin-top: .5rem;
+  background: var(--accent);
+  transform: skewX(-30deg);
+  box-shadow: 0 0 14px rgba(255, 59, 48, .7);
+}
+
+/* Header */
+.site-header { background: rgba(8, 8, 10, .82); border-bottom: 1px solid var(--accent); }
+.nav__menu a { text-transform: uppercase; letter-spacing: .1em; font-weight: 600; }
+
+/* Cut-corner cards */
+.project,
+.skill-group,
+.contact__form {
+  border: none;
+  border-left: 4px solid var(--accent);
+  background: linear-gradient(135deg, #15151b, #0e0e12);
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 22px 100%, 0 calc(100% - 22px));
+}
+.project:first-child { border-top: none; }
+
+/* Buttons and tags */
+.btn {
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  font-family: var(--display);
+  transform: skewX(-12deg);
+}
+.btn:hover { transform: skewX(-12deg) translateY(-2px); box-shadow: 0 0 18px rgba(255, 59, 48, .55); }
+.tags li { border-radius: 0; border: 1px solid rgba(255, 59, 48, .45); font-family: var(--font); font-weight: 600; }
+
+.project__badge { border-radius: 0; text-transform: uppercase; letter-spacing: .08em; }
+.project__details dt { font-family: var(--display); }
+.cert-img, .video-wrap, .field input, .field textarea { border-radius: 0; }
+.hero__photo { box-shadow: 0 0 0 4px rgba(255, 59, 48, .25), 0 0 32px rgba(255, 59, 48, .45); }
+
+/* The old light/dark switch no longer applies */
+.theme-toggle { display: none; }
